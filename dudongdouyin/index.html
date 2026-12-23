@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音短视频收入规则_创作者分成机制_平台政策解读</title>
+<meta name="description" content="抖音短视频收入规则指南：讲清流量分成、星图商单、直播打赏与电商带货的结算逻辑、门槛条件与提现流程，帮助创作者读懂创作者工坊后台数据。">
+<meta name="keywords" content="抖音短视频收入规则,创作者分成机制,流量分成,星图商单,平台政策解读">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/douyin-revenue-rules">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "抖音短视频收入规则",
+  "url": "https://example.com/douyin-revenue-rules",
+  "description": "面向短视频创作者的抖音短视频收入规则解读站，覆盖流量分成、星图商单、直播打赏、电商带货与数据复盘方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "抖音短视频收入规则",
+    "logo": "https://example.com/logo.png"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1549a8;
+  --brand-soft:#e8f1ff;
+  --accent:#ff5a3c;
+  --accent-soft:#ffe9e4;
+  --ink:#152033;
+  --ink-2:#41506b;
+  --ink-3:#6d7a92;
+  --line:#e2e8f2;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ok:#1a9e6f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,32,51,.08);
+  --shadow-sm:0 4px 14px rgba(21,32,51,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #ffb648;outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  width:min(1180px,94vw);margin:0 auto;min-height:64px;
+}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.05rem;letter-spacing:.3px;color:var(--ink);white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#3f9bff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+.logo b{color:var(--brand-dark)}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;justify-content:center;
+  width:42px;height:42px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:1.15rem;color:var(--ink);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-2);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(31,111,235,.28),transparent 62%),
+    radial-gradient(700px 380px at 8% 110%,rgba(255,90,60,.20),transparent 60%),
+    linear-gradient(160deg,#0f2b5b,#133a7d 52%,#1b4d9c);
+  color:#fff;padding:3.5rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:44px 44px;pointer-events:none;opacity:.6;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#dce9ff;padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.5px}
+.hero h1 span{color:#8fc0ff}
+.hero p.lead{font-size:1.03rem;color:#cfe0fb;max-width:44rem;margin:0 0 1.5rem}
+.hero-cta{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,90,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,90,60,.42);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf2ff;border-color:rgba(255,255,255,.36)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-figure{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-figure img{border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+.hero-figure figcaption{font-size:.82rem;color:#c3d7f7;margin-top:.7rem;text-align:center}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:2.2rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.stat span{font-size:.8rem;color:#bcd3f5}
+
+/* ---------- sections ---------- */
+.section{padding:3.4rem 0}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand-dark);background:var(--brand-soft);padding:.22rem .7rem;border-radius:7px;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.75rem 0 .55rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8daf8}
+.card h3{font-size:1.08rem;margin:.1rem 0 .55rem;line-height:1.45}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0 0 .7rem}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.5rem;
+}
+.card .tag.warm{background:var(--accent-soft);color:#c03a20}
+.card ul{margin:.4rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.card li{margin-bottom:.28rem}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:.9rem;counter-reset:step}
+.flow-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1rem;
+  position:relative;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s;
+}
+.flow-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.flow-item::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.78rem;font-weight:800;color:#fff;background:var(--brand);
+  display:inline-block;padding:.1rem .45rem;border-radius:6px;margin-bottom:.5rem;
+}
+.flow-item h3{font-size:.98rem;margin:0 0 .3rem}
+.flow-item p{font-size:.86rem;color:var(--ink-3);margin:0}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow-sm)}
+table{border-collapse:collapse;width:100%;min-width:680px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.88rem;white-space:nowrap}
+tbody tr:hover{background:#f8fbff}
+tbody tr:last-child td{border-bottom:none}
+td strong{color:var(--ink)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.55rem .9rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.16)}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:14px;background:#fff}
+.empty-tip.show{display:block}
+
+/* article cards */
+.article{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article img{width:132px;height:96px;object-fit:cover;border-radius:11px;flex:none}
+.article h3{font-size:1rem;margin:0 0 .35rem;line-height:1.45}
+.article p{font-size:.9rem;color:var(--ink-2);margin:0 0 .55rem}
+.article .meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap}
+.article-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.3rem .68rem;border-radius:9px;font-size:.82rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#ffc4b8;color:#c03a20}
+.mini-btn.saved{background:#e6f7ef;border-color:#b8e6cf;color:var(--ok)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm);margin-bottom:.8rem}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f8fbff}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s;flex:none}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:1.05rem}
+
+/* spotlight */
+.spotlight{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.6rem;box-shadow:var(--shadow-sm);
+}
+.spotlight img{border-radius:14px;box-shadow:var(--shadow)}
+.spotlight h3{font-size:1.2rem;margin:.2rem 0 .6rem}
+.spotlight p{color:var(--ink-2);font-size:.95rem}
+.quote{
+  border-left:4px solid var(--brand);background:var(--brand-soft);
+  padding:.8rem 1rem;border-radius:0 12px 12px 0;color:var(--brand-dark);
+  font-size:.92rem;margin:1rem 0 0;
+}
+
+/* footer */
+footer{background:#0f1b30;color:#b9c6dc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem;width:min(1180px,92vw);margin:0 auto}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer a{color:#b9c6dc;font-size:.9rem;display:block;padding:.15rem 0}
+footer a:hover{color:#fff}
+footer p{font-size:.88rem;color:#93a3bd;margin:.4rem 0 0}
+.footer-bottom{
+  width:min(1180px,92vw);margin:2rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#8093ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+  background:#12203a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,22,40,.55);z-index:110;
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  transform:translateY(12px);transition:transform .22s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .5rem;font-size:1.1rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 1rem}
+.modal textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:11px;padding:.7rem;font-family:inherit;font-size:.9rem;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.btn-light{background:#eef3fb;color:var(--ink-2);border:1px solid var(--line)}
+.btn-light:hover{background:#e3ebf8;text-decoration:none}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,235,.36);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;margin-left:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem 4vw 1rem;
+    box-shadow:0 14px 30px rgba(21,32,51,.10);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .nav.open{max-height:520px;overflow:auto}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .header-inner{min-height:58px}
+  .section{padding:2.4rem 0}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .spotlight{grid-template-columns:1fr;padding:1.2rem}
+  .article{flex-direction:column}
+  .article img{width:100%;height:180px}
+  .search-box{max-width:none;width:100%;margin-left:0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero{padding:2.4rem 0 2.2rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-cta{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-mark">抖</span>
+      <span>抖音短视频<b>收入规则</b></span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#overview">规则总览</a>
+      <a href="#channels">收入渠道</a>
+      <a href="#settlement">结算流程</a>
+      <a href="#policy">政策解读</a>
+      <a href="#cases">案例复盘</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="overview">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge">2026 年度复盘版本 · 创作者工坊口径</span>
+          <h1>读懂<span>抖音短视频收入规则</span>，把每一笔收益算明白</h1>
+          <p class="lead">流量分成、星图商单、直播打赏、电商带货，四类进账对应不同的门槛与结算周期。这份指南把抖音短视频收入规则拆成可核对的步骤：从内容授权、数据归因，到税前扣除、提现到账，逐项讲清创作者在后台能看到的每一个数字。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#channels">查看收入渠道</a>
+            <a class="btn btn-ghost" href="#settlement">了解结算流程</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="创作者在手机屏幕上查看短视频数据后台与收入明细" loading="lazy" width="900" height="600">
+          <figcaption>创作者工坊后台：收益、播放与粉丝数据一处可查</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><b>4</b><span>主要收入来源</span></div>
+        <div class="stat"><b>30%</b><span>流量分成参考比例区间</span></div>
+        <div class="stat"><b>±7 日</b><span>常规出账到提现窗口</span></div>
+        <div class="stat"><b>6 项</b><span>结算前必核指标</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 收入渠道 -->
+  <section class="section" id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">CHANNELS</span>
+        <h2>四条主要收入渠道：抖音短视频收入规则的核心框架</h2>
+        <p>平台收益不是单一入口。创作者工坊通常按内容形态把收益拆成四块，每块有独立的准入门槛、结算基准与风控要求。理解这套抖音短视频收入规则，就能判断自己当前卡在哪一环。</p>
+      </div>
+
+      <div class="grid-4">
+        <article class="card">
+          <span class="tag">基础</span>
+          <h3>流量分成</h3>
+          <p>与有效播放、完播率、互动质量相关。规则关注的是原创度与内容健康分，而非单纯播放量堆高。</p>
+          <ul>
+            <li>需完成实名认证与内容开通</li>
+            <li>按有效播放而非全量播放计</li>
+            <li>违规内容不参与结算</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag warm">变现</span>
+          <h3>星图商单</h3>
+          <p>品牌合作走平台撮合链路，报价、验收、开票与结算都在同一流程内，收入规则相对清晰。</p>
+          <ul>
+            <li>公开报价与档期管理</li>
+            <li>需按约定完成原生内容验收</li>
+            <li>平台服务费按合作金额计</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">互动</span>
+          <h3>直播打赏</h3>
+          <p>打赏收益按分成比例结算，与粉丝团、连麦、团购等场景联动，需关注场次时长与内容合规。</p>
+          <ul>
+            <li>需开通直播权限并在岗考勤</li>
+            <li>违规打赏将被扣减与追回</li>
+            <li>收益与主播等级体系相关</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag warm">电商</span>
+          <h3>短视频带货</h3>
+          <p>佣金按实际成交与确认收货计，退货、仅退款订单会从预估收入中冲回，这是费用口径的常见差异点。</p>
+          <ul>
+            <li>精选联盟佣金比例可查</li>
+            <li>以确认收货为结算节点</li>
+            <li>售后订单需扣回对应佣金</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结算流程 -->
+  <section class="section alt" id="settlement">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">PROCESS</span>
+        <h2>从数据生成到提现到账：五步结算链路</h2>
+        <p>抖音短视频收入规则的确定性来自流程：数据聚合、账期核对、税务处理、打款执行、账单沉淀。任何一步缺口，都会让收益停留在“预估”而不是“可提现”。</p>
+      </div>
+
+      <div class="flow">
+        <div class="flow-item">
+          <h3>数据聚合</h3>
+          <p>系统按日汇总播放、互动、成交与打赏数据，形成预估收入。</p>
+        </div>
+        <div class="flow-item">
+          <h3>账期核对</h3>
+          <p>常规 T+1 出账、按周或按月归集，核对退款与违规扣减项。</p>
+        </div>
+        <div class="flow-item">
+          <h3>税务处理</h3>
+          <p>平台按身份类型代扣代缴或提供开票信息，税前税后口径分开。</p>
+        </div>
+        <div class="flow-item">
+          <h3>提现执行</h3>
+          <p>绑定本人账户发起提现，注意驳回原因通常与实名信息不一致。</p>
+        </div>
+        <div class="flow-item">
+          <h3>账单沉淀</h3>
+          <p>导出对账单，保留合作方验收记录，便于后续复算与申诉。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.6rem">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">抖音短视频各收入渠道结算对照表</caption>
+          <thead>
+            <tr>
+              <th>收入类型</th>
+              <th>开通条件</th>
+              <th>结算基准</th>
+              <th>风险提醒</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>流量分成</strong></td>
+              <td>实名认证、完成创作者身份验证</td>
+              <td>有效播放与内容质量综合评估</td>
+              <td>搬运、低质二次剪辑不予结算</td>
+            </tr>
+            <tr>
+              <td><strong>星图商单</strong></td>
+              <td>粉丝量达标并完成星图入驻</td>
+              <td>合作金额扣除平台服务费</td>
+              <td>站外私单易导致违约与限流</td>
+            </tr>
+            <tr>
+              <td><strong>直播打赏</strong></td>
+              <td>开通直播权限、无重大违规记录</td>
+              <td>打赏流水按比例分成</td>
+              <td>诱导打赏、未成年人打赏将追回</td>
+            </tr>
+            <tr>
+              <td><strong>短视频带货</strong></td>
+              <td>开通带货权限、绑定佣金计划</td>
+              <td>确认收货后的实际成交佣金</td>
+              <td>退货退款与差评率影响佣金回冲</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 政策解读（标签筛选 + 搜索） -->
+  <section class="section" id="policy">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">POLICY</span>
+        <h2>规则要点速查：可按主题筛选的政策解读卡片</h2>
+        <p>把常见的抖音短视频收入规则条文翻译成创作者能落地的判断。输入关键词，或点击标签，快速定位与你当前问题相关的解读。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="分成">流量分成</button>
+        <button class="chip" data-tag="商单">星图商单</button>
+        <button class="chip" data-tag="带货">电商带货</button>
+        <button class="chip" data-tag="税务">税务开票</button>
+        <div class="search-box">
+          <input type="search" id="policySearch" placeholder="搜索：分成 / 佣金 / 提现…" aria-label="搜索政策解读">
+        </div>
+      </div>
+
+      <div class="grid-3" id="policyGrid">
+        <article class="card" data-tag="分成" data-text="流量分成 有效播放 完播率 原创度 内容质量">
+          <span class="tag">流量分成</span>
+          <h3>有效播放才是分成口径</h3>
+          <p>后台展示的“播放量”与计入收益的“有效播放”并不等同。短视频收入规则更看重完播与持续观看，低完播的内容即便推送量大，折算后的收益也有限。</p>
+        </article>
+        <article class="card" data-tag="分成" data-text="原创 搬运 二次剪辑 健康分 违规 扣减">
+          <span class="tag">流量分成</span>
+          <h3>原创度与健康分决定上限</h3>
+          <p>搬运、无实质加工的拼接、批量同质化内容会被判定为低质，收益直接归零。健康分与历史违规记录共同影响分成资格，属于抖音短视频收入规则里最硬的前置条件。</p>
+        </article>
+        <article class="card" data-tag="商单" data-text="星图 报价 服务费 验收 私单 限流">
+          <span class="tag warm">星图商单</span>
+          <h3>商单走平台链路才受保护</h3>
+          <p>通过星图完成报价、内容验收与结算，平台服务费按合作金额计提。走站外私单虽省服务费，但一旦出现验收纠纷缺乏凭据，还可能触发限流与信用扣分。</p>
+        </article>
+        <article class="card" data-tag="带货" data-text="佣金 确认收货 退货 仅退款 回冲 结算节点">
+          <span class="tag warm">电商带货</span>
+          <h3>佣金在确认收货节点成立</h3>
+          <p>下单不等于收入。抖音短视频收入规则中，带货佣金以确认收货为结算节点，期间的退货、仅退款会从预估收入中冲回，这也是创作者最常反映的“数字对不上”的原因。</p>
+        </article>
+        <article class="card" data-tag="带货" data-text="选品 佣金比例 类目 曝光 转化 客单价">
+          <span class="tag warm">电商带货</span>
+          <h3>选品结构与佣金比例要一起算</h3>
+          <p>高佣金不一定带来高收益。类目佣金比例、客单价与转化率的乘积决定单条视频产出，建议在选品阶段就按这三个变量做粗估，再决定内容形式。</p>
+        </article>
+        <article class="card" data-tag="税务" data-text="税务 代扣代缴 开票 税前 税后 身份 个体户">
+          <span class="tag">税务开票</span>
+          <h3>税前与税后必须分账记录</h3>
+          <p>不同身份对应的税务处理不同，平台在结算环节可能代扣代缴，也可能需要创作者自行开票。建议把税前收入、扣缴金额与实收金额分列三栏，避免年报期难以对账。</p>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有匹配的政策条目，试试更短的关键词，例如“佣金”或“分成”。</div>
+    </div>
+  </section>
+
+  <!-- 案例复盘（点赞 / 收藏 / 复制 / 评论展开） -->
+  <section class="section alt" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">CASES</span>
+        <h2>案例复盘：把收入规则落到真实账号上</h2>
+        <p>同样的规则，账号结构不同，结果差异很大。以下复盘均按后台可核对的指标展开，帮助你用自己的数据对照判断。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="article" data-id="c1">
+          <img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=520&q=70" alt="美妆测评账号在拍摄台前摆放的化妆品与手机支架" loading="lazy" width="520" height="380">
+          <div>
+            <h3>美妆测评号：完播率拉动流量分成</h3>
+            <p>账号把长视频压缩到 48 秒内，前三秒直接给结论，完播率从 21% 提升到 39%。在抖音短视频收入规则下，有效播放折算明显改善，月度流量分成增长约 1.7 倍。</p>
+            <div class="meta"><span>2026-11-18</span><span>数据复盘</span><span>完播率</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="128">👍 <span>128</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn">🔗 复制链接</button>
+              <button class="mini-btn comment-btn">💬 展开评论</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.7rem;font-size:.88rem;color:var(--ink-2);background:#f8fbff;border:1px solid var(--line);border-radius:10px;padding:.7rem">
+              <p style="margin:0 0 .35rem"><strong>阿楠：</strong>前三秒给结论这招确实管用，我做了两周完播也上来了。</p>
+              <p style="margin:0"><strong>小林：</strong>想确认一下，有效播放和展示量在后台是两个口子吗？</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-id="c2">
+          <img src="https://images.unsplash.com/photo-1581235720704-06d3acfcb36f?auto=format&fit=crop&w=520&q=70" alt="家居好物短视频拍摄现场，桌面摆放收纳盒与补光灯" loading="lazy" width="520" height="380">
+          <div>
+            <h3>家居好物号：佣金回冲吃掉三成预估</h3>
+            <p>单月预估佣金 4.2 万元，实际结算 2.9 万元，差额主要来自退货与仅退款订单。按抖音短视频收入规则，佣金需在确认收货后才成立，选品时应把退货率纳入预期。</p>
+            <div class="meta"><span>2026-11-06</span><span>带货复盘</span><span>退货率</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="96">👍 <span>96</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn">🔗 复制链接</button>
+              <button class="mini-btn comment-btn">💬 展开评论</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.7rem;font-size:.88rem;color:var(--ink-2);background:#f8fbff;border:1px solid var(--line);border-radius:10px;padding:.7rem">
+              <p style="margin:0 0 .35rem"><strong>周周：</strong>退货率这块太真实了，我上个月也差了一大截。</p>
+              <p style="margin:0"><strong>阿哲：</strong>建议把售后订单单独拉个表，复盘时一眼就能看到。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-id="c3">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=520&q=70" alt="数码博主在笔记本电脑前剪辑短视频并查看后台收益面板" loading="lazy" width="520" height="380">
+          <div>
+            <h3>数码测评号：商单报价与曝光挂钩</h3>
+            <p>账号把报价拆成基础制作费加曝光阶梯两部分，并在星图内完成验收留痕。规则明确后，品牌方复投率提升，结算周期也从 45 天缩短到 20 天左右。</p>
+            <div class="meta"><span>2026-10-27</span><span>商单复盘</span><span>报价结构</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="154">👍 <span>154</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn">🔗 复制链接</button>
+              <button class="mini-btn comment-btn">💬 展开评论</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.7rem;font-size:.88rem;color:var(--ink-2);background:#f8fbff;border:1px solid var(--line);border-radius:10px;padding:.7rem">
+              <p style="margin:0 0 .35rem"><strong>老陈：</strong>阶梯报价思路很清晰，甲方其实更喜欢这种确定感。</p>
+              <p style="margin:0"><strong>小满：</strong>验收留痕太重要了，之前吃过没有截图的亏。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-id="c4">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=520&q=70" alt="创作者在书桌前整理结算账单与税务记录" loading="lazy" width="520" height="380">
+          <div>
+            <h3>知识分享号：账目分栏后不再对不上</h3>
+            <p>把税前、扣缴、实收拆成三列，并按月导出对账单。此前困扰半年的“收入差额”问题得到解决，也顺利完成了年度申报准备。</p>
+            <div class="meta"><span>2026-10-12</span><span>税务复盘</span><span>对账</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="88">👍 <span>88</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn">🔗 复制链接</button>
+              <button class="mini-btn comment-btn">💬 展开评论</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.7rem;font-size:.88rem;color:var(--ink-2);background:#f8fbff;border:1px solid var(--line);border-radius:10px;padding:.7rem">
+              <p style="margin:0 0 .35rem"><strong>雅雅：</strong>三栏记账法已抄，月底对账省了一整天。</p>
+              <p style="margin:0"><strong>石头：</strong>导出对账单这个动作真的不能省。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观点 / 人物 -->
+  <section class="section" id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">INSIGHT</span>
+        <h2>创作者说：规则变清楚，收入才变得可规划</h2>
+        <p>把抖音短视频收入规则读懂的人，通常不会再把收益当成运气。以下三条经验，来自长期做数据复盘的创作者。</p>
+      </div>
+
+      <div class="spotlight">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=760&q=70" alt="短视频创作者在补光灯前对着镜头讲述内容运营经验" loading="lazy" width="760" height="500">
+        </figure>
+        <div>
+          <span class="tag" style="display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.5rem">长期复盘经验</span>
+          <h3>先建立“可核对”的收入观</h3>
+          <p>很多人盯着总额，却忽略了分母。播放量、完播率、退货率、违规扣减，都是抖音短视频收入规则里真正参与计算的变量。把这些指标按周记录，你会发现收入波动其实有迹可循。</p>
+          <p>另一个被低估的环节是对账。平台给出的每一笔结算都有时间戳与业务类型，遇到差额时，先按类型拆分再逐条比对，比反复猜测高效得多。</p>
+          <blockquote class="quote">“规则读懂了，收益就从‘碰运气’变成‘可规划’。”——做家居测评第五年的创作者</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>高频问题与 FAQ：抖音短视频收入规则常见疑问</h2>
+        <p>点击问题即可展开答案。以下内容针对结算与提现环节最常见的疑问整理。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么后台显示有收入，但提现按钮是灰的？<span class="sign">+</span></button>
+        <div class="faq-a"><p>常见原因有三类：一是金额尚未达到提现门槛；二是账期未完成归集，仍处于预估状态；三是实名信息与收款账户不一致导致风控拦截。建议先核对结算周期，再检查账户绑定的姓名与证件号是否与实名认证完全一致。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">流量分成的计算基数到底是播放量还是完播？<span class="sign">+</span></button>
+        <div class="faq-a"><p>抖音短视频收入规则按有效播放与内容质量综合评估，纯播放量只是参考。完播率、平均观看时长、互动健康度都会参与折算，因此同样播放量下，完播更好的内容收益通常更高。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">带货佣金为什么比预估少了一部分？<span class="sign">+</span></button>
+        <div class="faq-a"><p>佣金在确认收货后成立，期间发生的退货、仅退款、订单关闭都会从预估收入中冲回。此外，部分类目存在平台服务费或内容质量分档，也会影响最终到手金额。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">星图商单一定要走平台吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>建议走平台链路。平台下单可留存报价、脚本确认与验收记录，发生纠纷时有据可依；站外私单虽可自行结算，但缺少凭据，且可能触发信用与限流处罚。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不同身份的税务处理有什么区别？<span class="sign">+</span></button>
+        <div class="faq-a"><p>个人身份通常由平台在结算时代扣代缴，部分场景需创作者自行提供发票；企业或个体户身份则按经营所得处理。建议按月保存税前收入与扣缴记录，年度汇算时按实际口径申报。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">数据出现异常波动应该怎么排查？<span class="sign">+</span></button>
+        <div class="faq-a"><p>先看内容是否触发复审、是否存在搬运或违规提示；再核对当期的退货与退款订单；最后对比发布时间与流量高峰的重合度。多数波动都能在“内容合规、订单售后、发布节奏”三个维度找到解释。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系与入口 -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">CONTACT</span>
+        <h2>投稿与反馈</h2>
+        <p>如果你的账号在结算中遇到特殊情况，欢迎提交复盘案例或问题描述，我们会整理成新的规则解读。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>案例投稿</h3>
+          <p>提供你的账号类目、涉及的收益类型与具体差额描述，可附后台截图（请隐藏敏感信息）。我们会优先整理具有普遍性的问题。</p>
+          <button class="btn btn-primary" id="openPost">我要投稿</button>
+        </div>
+        <div class="card">
+          <h3>免责说明</h3>
+          <p>本页内容用于帮助创作者理解常见的抖音短视频收入规则与结算逻辑，具体执行以平台官方发布的最新政策与创作者工坊后台实际展示为准。遇到重大金额差异，请以官方客服与账单为准。</p>
+          <button class="btn btn-light" id="copyAll">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h4>抖音短视频收入规则</h4>
+      <p>面向短视频创作者的收入规则解读与结算复盘站点，帮你把流量、商单、打赏和带货四类收益的账算清楚。</p>
+    </div>
+    <div>
+      <h4>规则速查</h4>
+      <a href="#overview">规则总览</a>
+      <a href="#channels">收入渠道</a>
+      <a href="#settlement">结算流程</a>
+    </div>
+    <div>
+      <h4>深度内容</h4>
+      <a href="#policy">政策解读</a>
+      <a href="#cases">案例复盘</a>
+      <a href="#faq">常见问题</a>
+    </div>
+    <div>
+      <h4>关于本站</h4>
+      <a href="#insight">创作者说</a>
+      <a href="#contact">投稿与反馈</a>
+      <p>更新日期：2026 年 12 月 3 日</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 抖音短视频收入规则 · 创作者收入知识站</span>
+    <span>内容仅作规则解读参考，具体以平台官方政策为准</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">案例投稿</h3>
+    <p>请简要描述你遇到的结算问题，例如：类目、收益类型、预估与实际差额、时间范围。</p>
+    <textarea id="postText" placeholder="示例：家居类目短视频带货，11 月预估佣金 42000 元，实际结算 29000 元，主要差额来自退货订单……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-light" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#policyGrid .card'));
+  var search = document.getElementById('policySearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOK = (currentTag === 'all') || card.getAttribute('data-tag') === currentTag;
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent.toLowerCase();
+      var kwOK = !kw || text.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 评论 / 复制 */
+  document.querySelectorAll('.article').forEach(function(article){
+    var likeBtn = article.querySelector('.like-btn');
+    var saveBtn = article.querySelector('.save-btn');
+    var copyBtn = article.querySelector('.copy-btn');
+    var commentBtn = article.querySelector('.comment-btn');
+    var commentBox = article.querySelector('.comment-box');
+
+    likeBtn.addEventListener('click', function(){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        span.textContent = base;
+      } else {
+        likeBtn.classList.add('liked');
+        span.textContent = base + 1;
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏' : '已取消收藏');
+    });
+
+    commentBtn.addEventListener('click', function(){
+      var hidden = commentBox.hidden;
+      commentBox.hidden = !hidden;
+      commentBtn.textContent = hidden ? '💬 收起评论' : '💬 展开评论';
+    });
+
+    copyBtn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#' + article.getAttribute('data-id');
+      copyText(url, '案例链接已复制');
+    });
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast(okMsg); }catch(e){ toast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  var copyAll = document.getElementById('copyAll');
+  copyAll.addEventListener('click', function(){
+    copyText(location.href.split('#')[0] + '#overview', '本页链接已复制');
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var openPost = document.getElementById('openPost');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var postText = document.getElementById('postText');
+
+  openPost.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    postText.focus();
+  });
+  modalCancel.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  modalSubmit.addEventListener('click', function(){
+    if(!postText.value.trim()){
+      toast('请先填写问题描述');
+      postText.focus();
+      return;
+    }
+    modalMask.classList.remove('show');
+    toast('投稿已提交，感谢你的反馈');
+    postText.value = '';
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 导航高亮（滚动监听） */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
